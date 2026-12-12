@@ -5,7 +5,7 @@
 **Task:** 2 of 3 – MCP Server Integration  
 **Technology:** Model Context Protocol (MCP)  
 **Server:** Filesystem MCP Server  
-**Status:** Completed
+
 
 ## About the Internship
 
@@ -141,5 +141,7 @@ It demonstrates the MCP filesystem workflow and the execution of the assigned bu
 This task provided practical experience with the Model Context Protocol and filesystem integration.
 
 It demonstrated how MCP tools can help an AI assistant access project files, retrieve information, analyze customer feedback, and generate structured business documentation.
+
+---
 
 **[Nexlevr](https://github.com/Nexlevr) Internship – Beginner Track | Task 2 of 3**
